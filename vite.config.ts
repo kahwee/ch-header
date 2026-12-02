@@ -71,6 +71,10 @@ const copyPlugin = {
 }
 
 export default defineConfig({
+  input: {
+    popup: resolve(srcDir, 'ui', 'popup.html'),
+    background: resolve(srcDir, 'background.ts'),
+  },
   build: {
     minify: 'terser',
     terserOptions: {
@@ -78,11 +82,7 @@ export default defineConfig({
         drop_console: false,
       },
     },
-    rollupOptions: {
-      input: {
-        popup: resolve(srcDir, 'ui', 'popup.html'),
-        background: resolve(srcDir, 'background.ts'),
-      },
+    rolldownOptions: {
       output: {
         entryFileNames: (chunkInfo) => {
           if (chunkInfo.name === 'background') {

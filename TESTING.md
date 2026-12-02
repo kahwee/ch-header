@@ -105,6 +105,18 @@ Record new checks here with their date, scope, actual results and limits. Earlie
 results are in [the test history](docs/testing-history.md); they are historical
 evidence, not proof that the current checkout passes.
 
+### Build toolchain and dependency maintenance — December 1, 2026
+
+Vite 8.4 uses top-level browser entry points and Rolldown output options. The
+extension no longer installs a separate Linux Rollup binary. Storybook and Vitest
+were upgraded together with their respective add-ons.
+
+With pinned Node 26.13.0 and pnpm 12.25.1, the frozen install, 51 fast tests, full
+`pnpm check`, three release-recovery tests and dependency audit passed. The full
+check ran 515 extension tests with coverage, five offline header-echo tests, and
+built the extension ZIP and Storybook. Verification used the automated harnesses
+and build artifacts.
+
 ### Import byte limits and Hermes LSP — November 14, 2026
 
 Both library JSON import paths now enforce the file pickers' 1,000,000-byte
