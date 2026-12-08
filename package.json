@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@storybook/html": "^10.6.9",
+    "@storybook/html": "^11.0.2",
     "@storybook/html-vite": "^10.6.9",
     "@types/chrome": "0.3.9",
     "@types/node": "^26.6.11",
