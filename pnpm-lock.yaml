@@ -192,8 +192,8 @@ importers:
         specifier: 2.0.3
         version: 2.0.3(@types/node@26.6.11)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(terser@5.51.4))(workerd@1.20261208.1)
       '@storybook/html':
-        specifier: ^10.6.9
-        version: 10.6.9(storybook@10.6.9(react@19.3.1))
+        specifier: ^11.0.5
+        version: 11.0.5(storybook@10.6.9(react@19.3.1))
       '@storybook/html-vite':
         specifier: ^10.6.9
         version: 10.6.9(storybook@10.6.9(react@19.3.1))(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(terser@5.51.4))
@@ -1146,6 +1146,11 @@ packages:
     resolution: {integrity: sha512-qAKkiqtbo54fnEABpAILd6vUPMvWTHGgkNC655p6Ce0dxPHkGgJqLkkTtGuzrLCufFXJS3Zo9RTnhXcvTVkPFw==}
     peerDependencies:
       storybook: ^10.6.9
+
+  '@storybook/html@11.0.5':
+    resolution: {integrity: sha512-AmyELm65KoZEgnjTATBa+N16+4ft1l9ZWA+IJ0iJ2hqgEWq+u7B2ReLk8oIMJ9XHzBKcKMMJGlzNK1oZLn1xnQ==}
+    peerDependencies:
+      storybook: ^11.0.5
 
   '@storybook/icons@2.2.0':
     resolution: {integrity: sha512-FpUB/xizIrV1ILhCIYFo+TtQNN9YEoLjfcnAW0JtOXL+BcM2aisSysI0B54JMWDnljriXySBHgN6ps4s9lb75A==}
@@ -2675,6 +2680,11 @@ snapshots:
   '@storybook/html@10.6.9(storybook@10.6.9(react@19.3.1))':
     dependencies:
       '@storybook/global': 5.0.0
+      storybook: 10.6.9(react@19.3.1)
+      ts-dedent: 2.3.0
+
+  '@storybook/html@11.0.5(storybook@10.6.9(react@19.3.1))':
+    dependencies:
       storybook: 10.6.9(react@19.3.1)
       ts-dedent: 2.3.0
 
