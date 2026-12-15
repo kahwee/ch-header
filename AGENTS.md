@@ -42,6 +42,14 @@ read the relevant [TESTING.md](TESTING.md) cases before behavior changes.
   from actual Chrome checks. Inspect the final diff for API/storage changes,
   stale references, and generated files.
 
+## Header echo Workers
+
+Keep both test endpoints in [tools/header-echo](tools/header-echo/README.md)
+separate from the extension. Use `pnpm test:echo` offline. Use
+`pnpm test:echo:live` only for a live check with synthetic headers. Keep logging
+disabled on both Workers and never send real cookies or authorization headers.
+Use the pinned `cf` commands in the guide for packaging and deployment.
+
 ## Artifacts and releases
 
 - Preserve unrelated work. Keep QA captures, logs, and one-off reports under
