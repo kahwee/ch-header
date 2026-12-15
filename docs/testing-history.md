@@ -503,7 +503,7 @@ passed with pinned Node 26.7.0 / pnpm 11.25.0. The full check includes 444 exten
 tests and four new Worker security tests, plus build, package and Storybook.
 The Worker tests cover credential/unknown-header/query omission, sibling-only CORS
 without credentials, JSON reflection, fixed redirects, rejected POST bodies,
-HEAD behavior and security headers. Local Wrangler HTTP checks passed. Live curl
+HEAD behavior and security headers. Local Worker HTTP checks passed. Live curl
 requests to both Workers confirmed demo-header echo and credential omission.
 Python urllib received a 403 remotely; curl and real Chrome succeeded.
 
@@ -520,7 +520,7 @@ Actual Chrome toolbar popup, rebuilt `dist`, demo values only:
 | Revoke all website access                                    | No grants, all profiles off, both HTTPS Workers unchanged.                             |
 
 The test profile remains saved but off, with valid demo data and grants revoked.
-The local Wrangler process was stopped; the main tester is left open. No system
+The local Worker process was stopped; the main tester is left open. No system
 settings were changed. Evidence is ignored under `.local/qa/permission-retest/`.
 No full Chrome restart, incognito, Firefox or Safari testing was performed.
 

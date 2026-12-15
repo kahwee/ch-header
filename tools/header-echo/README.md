@@ -20,15 +20,23 @@ Responses use `no-store` and a restrictive CSP. The page renders values as text.
 - `/redirect`: fixed redirect to `/headers/other`.
 - `/`: instructions and buttons for same-origin and sibling-origin checks.
 
-With Wrangler 4.131.1 installed and logged into the kahwee.com Cloudflare account:
+Install dependencies with `pnpm install --frozen-lockfile` from the repository
+root. Sign in to the kahwee.com Cloudflare account with `pnpm exec cf auth login`
+before publishing. Run the checks and preview from the repository root.
 
 ```sh
-pnpm test:echo       # offline security tests
-pnpm test:echo:live  # deployed kahwee.com endpoints
-wrangler dev --config tools/header-echo/wrangler.jsonc --env ''
-wrangler deploy --config tools/header-echo/wrangler.jsonc --env '' --dry-run
-wrangler deploy --config tools/header-echo/wrangler.jsonc --env ''
-wrangler deploy --config tools/header-echo/wrangler.jsonc --env peer
+pnpm test:echo
+pnpm test:echo:live
+pnpm exec sh -c 'cd tools/header-echo && vite'
+```
+
+Stop the preview before packaging. Each build replaces the previous output,
+so build the intended origin immediately before deploying. Remove `--dry-run`
+only for the origin you want to publish.
+
+```sh
+pnpm exec sh -c 'cd tools/header-echo && vite build && cf deploy --prebuilt --dry-run'
+pnpm exec sh -c 'cd tools/header-echo && vite build --mode peer && cf deploy --prebuilt --dry-run'
 ```
 
 Custom domains and their exact CORS/CSP peer origins are configured in source.

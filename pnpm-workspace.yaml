@@ -1,5 +1,6 @@
 allowBuilds:
   esbuild: true
+  workerd: false
 engineStrict: true
 minimumReleaseAgeExclude:
   - terser@5.51.2

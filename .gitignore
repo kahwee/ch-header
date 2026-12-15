@@ -28,3 +28,4 @@ private-key.xml
 
 # Local agent records can contain credentials.
 .claude/settings.local.json
+.cloudflare/
