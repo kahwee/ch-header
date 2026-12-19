@@ -12,6 +12,10 @@ and action tests. `pnpm test:fast:watch` keeps it running while editing.
 Undo and status updates using the real popup template. `pnpm test` watches;
 `pnpm test:run` exits. Tests use jsdom and mocked Chrome APIs, so also test Chrome.
 
+On 18 December 2026, the dependency refresh passed `pnpm check` (515 tests,
+coverage, extension packaging, and Storybook build). It did not include an
+interactive Chrome toolbar check.
+
 ## Fast harness
 
 `src/test/popup-harness.ts` mounts the production popup and custom checkbox, with
