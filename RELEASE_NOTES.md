@@ -1,11 +1,10 @@
-# ChHeader 0.4.8
+# ChHeader 0.4.9
 
-Header values now reject unsupported ASCII control characters before saving,
-while preserving horizontal tabs and the existing line-break validation. Invalid
-values stay visible for correction without replacing the saved value.
+Profile approval now reflects the site access Chrome has already granted,
+including a broader permission that covers the sites a profile needs.
+Changing profiles while Chrome checks access no longer leaves a stale status.
 
-Updated compatible development dependencies and pinned GitHub Actions. Release
-recovery preserves already-published archives and checksums rather than replacing
-them.
+JSON imports enforce their size limit in UTF-8 bytes.
 
-No new permissions or storage-format changes.
+This release also includes safer build-tool versions. No new permissions or
+storage-format changes.
