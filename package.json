@@ -51,7 +51,7 @@
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
-    "cf": "1.1.0",
+    "cf": "1.2.0",
     "jsdom": "^31.3.0",
     "storybook": "^11.0.7",
     "terser": "^5.51.4",
