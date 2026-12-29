@@ -43,20 +43,20 @@
     "test:echo:live": "node --test tools/header-echo/live.test.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
-    "@cloudflare/vite-plugin": "2.2.0",
-    "@storybook/html": "^11.0.7",
-    "@storybook/html-vite": "^11.0.7",
+    "@biomejs/biome": "2.6.12",
+    "@cloudflare/vite-plugin": "2.2.3",
+    "@storybook/html": "^11.1.0",
+    "@storybook/html-vite": "^11.1.0",
     "@types/chrome": "0.3.10",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
-    "cf": "1.1.0",
+    "cf": "1.4.0",
     "jsdom": "^31.3.0",
     "storybook": "^11.0.7",
     "terser": "^5.51.4",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.30.1"
